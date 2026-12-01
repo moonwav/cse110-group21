@@ -44,7 +44,7 @@ export const questionTemplates: QuestionTemplate[] = [
     formula: "percentOf",
     points: 7,
     hint: "Multiply ${budget} by {percent}, then divide by 100.",
-    picture: "/shopping.png"
+    picture: `${import.meta.env.BASE_URL}shopping.png` 
   },
   {
     id: "snack-budget",
@@ -60,7 +60,7 @@ export const questionTemplates: QuestionTemplate[] = [
     formula: "percentOf",
     points: 7,
     hint: "Multiply ${budget} by {percent}, then divide by 100.",
-    picture: "/lemonade_shop.png"
+    picture: `${import.meta.env.BASE_URL}lemonade_shop.png` 
   },
   {
     id: "arcade-tickets",
@@ -76,7 +76,7 @@ export const questionTemplates: QuestionTemplate[] = [
     formula: "percentOf",
     points: 7,
     hint: "Multiply ${budget} by {percent}, then divide by 100.",
-    picture: "/arcade.png"
+    picture: `${import.meta.env.BASE_URL}arcade.png` 
   },
   {
     id: "lunch-drink",
@@ -92,7 +92,7 @@ export const questionTemplates: QuestionTemplate[] = [
     formula: "percentOf",
     points: 7,
     hint: "Multiply ${budget} by {percent}, then divide by 100.",
-    picture: "/restaurant.png"
+    picture: `${import.meta.env.BASE_URL}restaurant.png` 
   },
   {
     id: "jacket-discount",
@@ -107,7 +107,7 @@ export const questionTemplates: QuestionTemplate[] = [
     formula: "discount",
     points: 10,
     hint: "Find {percent}% of ${price}, then subtract it from ${price}.",
-    picture: "/shopping_sale.png"
+    picture: `${import.meta.env.BASE_URL}shopping_sale.png` 
   },
   {
     id: "meal-tip",
@@ -123,7 +123,7 @@ export const questionTemplates: QuestionTemplate[] = [
     formula: "tip",
     points: 10,
     hint: "Find {percent}% of ${price}, then add it to ${price}.",
-    picture: "/food_court.png"
+    picture: `${import.meta.env.BASE_URL}food_court.png`
   },
   {
     id: "ticket-tax",
@@ -139,7 +139,7 @@ export const questionTemplates: QuestionTemplate[] = [
     formula: "tax",
     points: 10,
     hint: "Find {percent}% of ${price}, then add it to ${price}.",
-    picture: "/park.png"
+    picture: `${import.meta.env.BASE_URL}park.png`
   },
   {
     id: "sticker-before-tax",
@@ -155,7 +155,7 @@ export const questionTemplates: QuestionTemplate[] = [
     formula: "reverseTax",
     points: 14,
     hint: "Divide ${price} by 1 plus {percent}% written as a decimal.",
-    picture: "/stickers.png"
+    picture: `${import.meta.env.BASE_URL}stickers.png`
   },
   {
     id: "cheaper-ride",
@@ -173,7 +173,7 @@ export const questionTemplates: QuestionTemplate[] = [
     formula: "compare",
     points: 14,
     hint: "Take {percentA}% off ${priceA} and {percentB}% off ${priceB}, then pick the lower price.",
-    picture: "/rollercoaster.png"
+    picture: `${import.meta.env.BASE_URL}rollercoaster.png`
   },
   {
     id: "hoodie-sale-tax",
@@ -190,6 +190,6 @@ export const questionTemplates: QuestionTemplate[] = [
     formula: "discountThenTax",
     points: 14,
     hint: "Take {discount}% off ${price}, then add {tax}% tax to what is left.",
-    picture: "/sale.png"
+    picture: `${import.meta.env.BASE_URL}sale.png`
   },
 ];

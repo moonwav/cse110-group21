@@ -187,7 +187,7 @@ export default class MainMenuView implements View {
 		this.group.add(this.mini_game_button);
 
 		
-		Konva.Image.fromURL("/travel.png",(image) => {
+		Konva.Image.fromURL(`${import.meta.env.BASE_URL}travel.png`,(image) => {
 			const travel_scale = Math.min((this.mini_game_button_shape.y() - (this.info_button_shape.y()+ this.info_button_shape.height()))/image.height(), this.mini_game_button_shape.width()/image.width());
 			image.scale({
 				x: travel_scale,
@@ -205,7 +205,7 @@ export default class MainMenuView implements View {
 			
 		});
 
-		Konva.Image.fromURL("/shopping_sale.png",(image) => {
+		Konva.Image.fromURL(`${import.meta.env.BASE_URL}shopping_sale.png`,(image) => {
 			const shopping_scale = Math.min((this.mini_game_button_shape.y() - (this.info_button_shape.y()+ this.info_button_shape.height())- 1.5*this.main_card.x())/image.height(), (this.mini_game_button_shape.x() - 1.5*this.main_card.x())/image.width());
 			image.scale({
 				x: shopping_scale,
@@ -223,7 +223,7 @@ export default class MainMenuView implements View {
 			
 		});
 
-		Konva.Image.fromURL("/money.png",(image) => {
+		Konva.Image.fromURL(`${import.meta.env.BASE_URL}money.png`,(image) => {
 			const money_scale = Math.min((this.mini_game_button_shape.y() - (this.info_button_shape.y()+ this.info_button_shape.height())- 1.5*this.main_card.x())/image.height(), (this.mini_game_button_shape.x() - 1.5*this.main_card.x())/image.width());
 			image.scale({
 				x: money_scale,
